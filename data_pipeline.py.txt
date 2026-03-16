@@ -1,0 +1,18 @@
+# Simple data pipeline example
+
+customers = [
+    {"id": 1, "name": "Rahul", "city": "Pune"},
+    {"id": 2, "name": "Amit", "city": "Mumbai"},
+    {"id": 3, "name": "Sara", "city": "Delhi"}
+]
+
+def get_customers():
+    return customers
+
+def print_customers():
+    data = get_customers()
+    
+    for customer in data:
+        print(customer["id"], customer["name"], customer["city"])
+
+print_customers()
