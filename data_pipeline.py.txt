@@ -1,9 +1,9 @@
 # Simple data pipeline example
 
 customers = [
-    {"id": 1, "name": "Rahul", "city": "Pune"},
-    {"id": 2, "name": "Amit", "city": "Mumbai"},
-    {"id": 3, "name": "Sara", "city": "Delhi"}
+    {"id": 1, "name": "Rahul", "city": "Pune", "email": "rahul@gmail.com"},
+    {"id": 2, "name": "Amit", "city": "Mumbai", "email": "amit@gmail.com"},
+    {"id": 3, "name": "Sara", "city": "Delhi", "email": "sara@gmail.com"}
 ]
 
 def get_customers():
@@ -11,8 +11,13 @@ def get_customers():
 
 def print_customers():
     data = get_customers()
-    
+
     for customer in data:
-        print(customer["id"], customer["name"], customer["city"])
+        print(
+            customer["id"],
+            customer["name"],
+            customer["city"],
+            customer["email"]
+        )
 
 print_customers()
